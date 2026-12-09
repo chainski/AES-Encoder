@@ -1,4 +1,4 @@
-#    AES-Encoder - PowerShell crypter
+#    AES-Encoder - PowerShell File Crypter
 #    Copyright (C) 2022 Chainski
 #
 #    This program is free software: you can redistribute it and/or modify
@@ -20,10 +20,8 @@
 Param(
     [Parameter(ValueFromPipeline, ValueFromPipelineByPropertyName)]
     [string] $infile,
-
     [Parameter(ValueFromPipeline, ValueFromPipelineByPropertyName)]
     [string] $outfile,
-
     [Parameter(ValueFromPipeline, ValueFromPipelineByPropertyName)]
     [string] $iterations = 4
 )
