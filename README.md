@@ -61,3 +61,8 @@ Invoke-AES-Encoder -InFile invoke-mimikatz.ps1 -OutFile aesmimi.ps1 -Iterations 
 ## Credits
 - [Xentropy](http://twitter.com/SamuelAnttila)
 - [SecForce](http://twitter.com/SECFORCE_LTD)
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — commercial virtualization/obfuscation for PowerShell you **own** and distribute (contrasts with encoder utilities). [VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension).
+
